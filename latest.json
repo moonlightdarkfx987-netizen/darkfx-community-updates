@@ -1,9 +1,9 @@
 {
-  "versionCode": 110,
-  "versionName": "4.79",
-  "apkUrl": "https://github.com/moonlightdarkfx987-netizen/darkfx-community-updates/releases/download/v4.79/darkfx_community_release_version.v4.79.apk",
-  "sha256": "873ef4efd933fa412feb91e4c8ee0f0bda732425f85331cc5cd7e687dc079384",
+  "versionCode": 112,
+  "versionName": "4.80",
+  "apkUrl": "https://github.com/moonlightdarkfx987-netizen/darkfx-community-updates/releases/download/v4.80/app-release.apk",
+  "sha256": "21a9886eea995d6885eb5cc98305960a16cae8f3aaf69175e2707bc0775a7ad",
   "sizeBytes": 171374201,
   "mandatory": true,
-  "releaseNotes": "bug fixes"
+  "releaseNotes": "Darkfx Ultra navbar improvements: elastic pill bounce and responsive bar motion; colors retained."
 }
