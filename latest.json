@@ -1,9 +1,9 @@
 {
-  "versionCode": 122,
-  "versionName": "4.90",
-  "apkUrl": "https://github.com/moonlightdarkfx987-netizen/darkfx-community-updates/releases/download/v4.90/app-release.apk",
-  "sha256": "e8809d09d27ca6eceb06d12080d95f1069c7f135a65eaf5f4cdaaf4ce4cdf43b",
-  "sizeBytes": 171374205,
+  "versionCode": 123,
+  "versionName": "4.91",
+  "apkUrl": "https://github.com/moonlightdarkfx987-netizen/darkfx-community-updates/releases/download/v4.91/app-release.apk",
+  "sha256": "aa322de4a6ea4a8893a3bb584661d22b75c5b0548ffd7b0330bb0b27703dbd7a",
+  "sizeBytes": 171374201,
   "mandatory": true,
-  "releaseNotes": "improvements"
+  "releaseNotes": "improvements in navbar colors"
 }
