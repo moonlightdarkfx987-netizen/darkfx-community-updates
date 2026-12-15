@@ -1,9 +1,9 @@
 {
-  "versionCode": 112,
-  "versionName": "4.80",
-  "apkUrl": "https://github.com/moonlightdarkfx987-netizen/darkfx-community-updates/releases/download/v4.80/app-release.apk",
-  "sha256": "21a9886eea995d68a85eb5cc98305960a16cae8f3aaf69175e2707bc0775a7ad",
+  "versionCode": 115,
+  "versionName": "4.83",
+  "apkUrl": "https://github.com/moonlightdarkfx987-netizen/darkfx-community-updates/releases/download/v4.83/app-release.apk",
+  "sha256": "8fddfc5b151d56263fb6ba004ec0a566a8599c34cd4aa4a6d66dd9ddb462e706",
   "sizeBytes": 171374201,
   "mandatory": true,
-  "releaseNotes": "bug fixes"
+  "releaseNotes": "improvments in navbar"
 }
